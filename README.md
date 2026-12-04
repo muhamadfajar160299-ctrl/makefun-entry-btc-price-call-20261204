@@ -1,8 +1,8 @@
 # Bitcoin Price Call: One Number, One Case
 
 [![make.fun](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![rank](https://make.fun/badge/muhamadfajar160299-ctrl/makefun-entry-btc-price-call-20261204/rank.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![reward](https://make.fun/badge/muhamadfajar160299-ctrl/makefun-entry-btc-price-call-20261204/reward.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/muhamadfajar160299-ctrl/makefun-entry-btc-price-call-20261204/rank.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/muhamadfajar160299-ctrl/makefun-entry-btc-price-call-20261204/reward.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
 Entry for the [Bitcoin Price Call: One Number, One Case](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) competition on make.fun.
 
